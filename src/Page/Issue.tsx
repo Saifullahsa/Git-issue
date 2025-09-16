@@ -17,7 +17,7 @@ export default function IssueList() {
   const [editBody, setEditBody] = useState("");
   const [loading, setLoading] = useState(false);
 
-  const API = "http://localhost:5000";
+  const API = "https://git-node-js.onrender.com";
   const navigate = useNavigate();
 
   async function fetchIssues() {
